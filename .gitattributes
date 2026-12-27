@@ -1,0 +1,24 @@
+# Normalize line endings so the repo behaves identically on macOS and Windows
+* text=auto eol=lf
+*.ts text eol=lf
+*.tsx text eol=lf
+*.json text eol=lf
+*.css text eol=lf
+*.html text eol=lf
+*.md text eol=lf
+# Binaries
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.tiff binary
+*.heic binary
+*.dng binary
+*.cr2 binary
+*.cr3 binary
+*.nef binary
+*.arw binary
+*.raf binary
+*.rw2 binary
+*.icns binary
+*.ico binary
